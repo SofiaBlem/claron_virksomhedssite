@@ -22,14 +22,18 @@ ul {
   z-index: 10;
   display: flex;
   align-items: center;
-  gap: 40px;
-  padding: 15px 50px;
+  gap: var(--space-2);
+  padding: var(--space-2);
 }
 
 .logo {
-  color: #6b1a1f;
-  font-size: 40px;
+  color: var(--text_light);
+  font-size: var(--space-3);
   letter-spacing: 1px;
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
 }
 
 .menu {
@@ -43,8 +47,13 @@ ul {
 }
 
 .menu a {
-  color: #ffffff;
-  font-size: 18px;
+  color: var(--text_light);
+  font-size: var(--space-1);
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.02rem;
+  line-height: var(--space-15);
 }
 
 .menu a:hover,
@@ -53,8 +62,8 @@ ul {
 }
 
 .ikon img {
-  width: 36px;
-  height: 36px;
+  width: var(--space-2);
+  height: var(--space-2);
 }
 
 /* Kryds og pile skjules på computer */
@@ -498,6 +507,8 @@ ul {
 
 .kort-tekst p {
   font-size: 17px;
+  max-width: 30ch;
+  margin-top: 10px;
 }
 
 .pil {
@@ -844,7 +855,11 @@ ul {
   color: #ffffff;
   font-size: 52px;
   letter-spacing: 1px;
-  margin-bottom: 5px;
+  margin-bottom: 30px;
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
 }
 
 .footer-menu ul {
