@@ -5,12 +5,256 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Forside</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <meta name="robots" content="noindex">
     <link rel="stylesheet" href="./style/generel.css">
     <link rel="stylesheet" href="./style/index_css.css">
+    <link rel="shortcut icon" href="./img_index/favicon.ico" type="image/x-icon">
 </head>
 
 <body>
+    <!-- HEADER -->
+    <header class="header">
 
+        <button class="burger" aria-label="Åbn menu" aria-expanded="false">
+            <img src="./img_index/burger.png" alt="">
+        </button>
+
+        <a href="index.html" class="logo">CLARÓN</a>
+
+        <nav class="menu">
+            <button class="luk" aria-label="Luk menu">
+                <img src="./img_index/luk.png" alt="">
+            </button>
+
+            <ul>
+                <li>
+                    <a href="index.html" class="aktiv">
+                        Forside <img src="./img_index/menu-pil.png" alt="" class="menu-pil">
+                    </a>
+                </li>
+                <li>
+                    <a href="konfirmationskjoler.html">
+                        Konfirmationskjoler <img src="./img_index/menu-pil.png" alt="" class="menu-pil">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        Kollektioner <img src="./img_index/menu-pil.png" alt="" class="menu-pil">
+                    </a>
+                </li>
+                <li>
+                    <a href="om_os.html">
+                        Om os <img src="./img_index/menu-pil.png" alt="" class="menu-pil">
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <a href="#" class="ikon ikon-sog">
+            <img src="./img_index/sog.png" alt="Søg">
+        </a>
+        <a href="#" class="ikon ikon-gave">
+            <img src="./img_index/gave.png" alt="Kurv">
+        </a>
+
+    </header>
+    <!-- MAIN -->
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+            <img src="./img_index/hero.webp" alt="Pige i hvid blondekjole til modeshow" class="hero-billede">
+
+            <div class="hero-indhold">
+                <h1>KONFIRMATIONSKJOLER</h1>
+                <div class="knapper">
+                    <a href="konfirmationskjoler.html" class="knap knap-fyldt">Se vores konfirmationskjoler</a>
+                    <a href="#" class="knap knap-kant">Book Prøvetid</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- DRØMMEKJOLE -->
+        <section class="dromme">
+            <h2>FIND DIN DRØMMEKJOLE HOS CLARÓN</h2>
+            <p>
+                Hos CLARÓN finder du smukke konfirmationskjoler i stilrent design, lækre materialer og
+                god pasform. Vores kollektioner byder på alt fra enkle og klassiske kjoler til romantiske
+                designs med blonder og feminine detaljer.
+            </p>
+
+            <div class="dromme-billeder">
+                <img src="./img_index/historie.webp" alt="Pige i hvid kjole set bagfra">
+                <img src="img/sko.jpg" alt="Hvide sko med blomster">
+            </div>
+        </section>
+
+        <!-- FIND KJOLEN TIL DIG -->
+        <section class="find">
+            <h2>FIND KJOLEN TIL DIG</h2>
+            <p class="find-tekst">
+                Uanset om du drømmer om blonder, chiffon eller en enkel silhuet, starter det her.
+            </p>
+
+            <div class="find-grid">
+
+                <!-- Venstre kort -->
+                <a href="produktside.html" class="kort kort-hoj">
+                    <div class="kort-billede-boks">
+                        <img src="./img_index/blondekjole_ryg_beige.webp" alt="Pige i hvid blondekjole">
+                    </div>
+                    <div class="kort-tekst">
+                        <img src="./img_index/pil.png" alt="" class="pil">
+                        <h3>Blonde kjoler</h3>
+                        <p>Tidløs elegance med blonder fra top til tå.</p>
+                    </div>
+                </a>
+
+                <!-- Citat -->
+                <div class="citat">
+                    <blockquote>
+                        <span class="citat-tegn">“</span>
+                        Det føltes som om butikken var vores. Hun fandt kjolen på under en time – og den sad,
+                        som var den syet til hende.
+                    </blockquote>
+                    <p class="citat-navn">Emma, KONFIRMERET 2024</p>
+                </div>
+
+                <!-- Højre kort -->
+                <a href="konfirmationskjoler.html" class="kort">
+                    <img src="./img_index/to_piger_sofa.webp" alt="To piger i hvide kjoler på en sofa"
+                        class="kort-billede">
+                    <div class="kort-tekst">
+                        <img src="./img_index/pil.png" alt="" class="pil">
+                        <h3>Se alle vores kjoler</h3>
+                        <p>Udforsk hele kollektionen og find kjolen, der føles som dig.</p>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- VEJEN TIL DIN DRØMMEKJOLE -->
+        <section class="vejen">
+            <h2>VEJEN TIL DIN DRØMMEKJOLE</h2>
+
+            <div class="trin-liste">
+
+                <div class="trin">
+                    <div class="trin-nummer">01</div>
+                    <h3>Book en tid</h3>
+                    <p>
+                        Vælg et tidspunkt online. Du får butikken og en stylist helt
+                        for jer selv i 60 minutter.
+                    </p>
+                </div>
+
+                <div class="trin">
+                    <div class="trin-nummer">02</div>
+                    <h3>Personlig rådgivning</h3>
+                    <p>
+                        Vi finder kjoler frem efter din stil og størrelse, og du prøver så
+                        mange, du har lyst til.
+                    </p>
+                </div>
+
+                <div class="trin">
+                    <div class="trin-nummer">03</div>
+                    <h3>Tilpasning</h3>
+                    <p>
+                        Vores skrædder syr kjolen til efter behov, så den sidder perfekt
+                        på dagen. Afhentning (antal) uger før senest.
+                    </p>
+                </div>
+
+            </div>
+
+            <a href="#" class="knap knap-fyldt">Book tid nu</a>
+        </section>
+
+        <!-- CLARÓNS HISTORIE -->
+        <section class="historie">
+            <img src="./img_index/gruppe.webp" alt="Pige i hvid kjole griner sammen med en stylist"
+                class="historie-billede">
+
+            <div class="historie-tekst">
+                <h2>CLARÓNS HISTORIE</h2>
+                <h3>Kjoler til de dage, man husker</h3>
+
+                <p>
+                    Clarón startede med en enkel idé: Konfirmationen er en af de første store dage i livet,
+                    og kjolen skal føles som dig. Derfor vælger vi hver model med omhu, og derfor tager vi
+                    os tid til hver eneste prøvning.
+                </p>
+                <p>
+                    I vores butik på Vester Farimagsgade møder du stylister, der lytter, og en skrædder,
+                    der sørger for, at kjolen sidder, som den skal. Ingen travlhed, intet pres – bare plads
+                    til at finde den rigtige.
+                </p>
+
+                <a href="om_os.html" class="knap knap-kant-mork">Læs hele historien</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <!-- Kontakt -->
+        <div class="footer-kontakt">
+            <h4>Kontakt</h4>
+            <p>
+                COPENHAGENBRIDAL<br>
+                by CLARÓN<br>
+                Vester Farimagsgade 3<br>
+                DK-1606, København V<br>
+                Telefon: +45 33240300<br>
+                Email: mail@claron.dk<br>
+                CVR: 27426921
+            </p>
+        </div>
+
+        <!-- Midte -->
+        <div class="footer-midte">
+            <a href="index.html" class="footer-logo">CLARÓN</a>
+
+            <nav class="footer-menu">
+                <ul>
+                    <li><a href="index.html" class="aktiv">Forside</a></li>
+                    <li><a href="konfirmationskjoler.html">Konfirmationskjoler</a></li>
+                    <li><a href="#">Kollektioner</a></li>
+                    <li><a href="om_os.html">Om os</a></li>
+                </ul>
+            </nav>
+
+            <div class="nyhedsbrev">
+                <h4>Tilmeld vores nyhedsbrev</h4>
+                <form>
+                    <input type="email" placeholder="Din E-mail">
+                    <button type="submit">TILMELD</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Sociale medier -->
+        <div class="footer-sociale">
+            <h4>Sociale Medier</h4>
+            <div class="sociale-ikoner">
+                <a href="#"><img src="./img_index/youtube.png" alt="YouTube"></a>
+                <a href="#"><img src="./img_index/facebook.png" alt="Facebook"></a>
+                <a href="#"><img src="./img_index/x.png" alt="Twitter"></a>
+                <a href="#"><img src="./img_index/instagram.png" alt="Instagram"></a>
+                <a href="#"><img src="./img_index/linkedin.png" alt="LinkedIn"></a>
+            </div>
+        </div>
+
+    </footer>
+    <script src="script_index.js"></script>
 </body>
 
 </html>
