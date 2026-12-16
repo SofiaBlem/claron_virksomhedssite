@@ -5,12 +5,144 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Om os</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+   
     <link rel="stylesheet" href="./style/generel.css">
     <link rel="stylesheet" href="./style/om_os_css.css">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
 </head>
+
+<script>
+
+</script>
 
 <body>
 
-</body>
+<header class="header">
+    <a href="index.html" class="logo">
+        <img src="icones/CLARÓN.svg" alt="Clarón" class="logo-img">
+    </a>
 
+    <nav class="nav">
+        <ul class="menu">
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="konfirmationskjoler.html">Konfirmationskjoler</a></li>
+            <li><a href="produktside.html">Kollektioner</a></li>
+            <li><a href="om_os.html">Om os</a></li>
+        </ul>
+    </nav>
+
+    <div class="header-actions">
+        <a href="booking.html" class="btn">Book Prøvetid</a>
+        <a href="kurv.html" class="icon" aria-label="Kurv">
+            <svg viewBox="54 44 136 150" fill="none" stroke="currentColor"
+                 stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+                <polygon points="62,99 179,68 185,91 68,122"/>
+                <rect x="79" y="122" width="102" height="66"/>
+                <line x1="130" y1="122" x2="130" y2="188"/>
+                <line x1="79" y1="155" x2="181" y2="155"/>
+                <path d="M122 84 C110 74 92 74 96 84 C99 92 114 90 122 84 Z"/>
+                <path d="M122 84 C124 70 132 56 140 62 C147 68 134 80 122 84 Z"/>
+            </svg>
+        </a>
+        <button class="burger" aria-label="Åbn menu" aria-expanded="false">
+            <span class="line"></span>
+            <span class="line"></span>
+            <span class="line"></span>
+        </button>
+    </div>
+</header>
+
+<main>
+
+   <section class="grid1_1-2">
+    <img src="images/claus og roya.webp" alt="Claus og Roya i butikken">
+    <div class="text">
+        <span class="label">Vores historie</span>
+        <h1>Stifterne bag CLARÓN</h1>
+
+        <p class="intro">CLARÓN er skabt af Claus Rønberg og Roya Bamdad, som tilsammen har 20 års erfaring med kjoler.</p>
+
+        <p>Eventyret begyndte, da de begge mistede deres job og stod over for et valg. I stedet for at søge nyt, valgte de at satse på sig selv og starte deres egen virksomhed.</p>
+
+        <p>Roya voksede op i Iran, hvor hun tilbragte sin barndom ved symaskinen sammen med sin mormor. Her lærte hun håndværket og fik sin kærlighed til stof, snit og detaljer. Claus kom fra en helt anden verden: I 10 år var han salgs- og marketingchef i IT-branchen.</p>
+
+        <p>De begyndte med festkjoler, men fandt hurtigt deres plads inden for brude- og konfirmationskjoler, hvor de kunne være med til nogle af livets største dage.</p>
+    </div>
+</section>
+
+    <!-- 2: Claus -->
+    <section class="grid2_1-1">
+        <div class="claus_text">
+            <h2>Claus Rønberg</h2>
+            <p class="titel">Medstifter og forretningsansvarlig</p>
+        </div>
+        <div class="claus_img">
+            <img src= "images/claus og roya 3.webp"  alt="Portræt af Claus Rønberg">
+            <img src="images/claus 2.webp" alt="Claus retter en kjole">
+        </div>
+    </section>
+
+    <!-- 3: Roya -->
+    <section class="grid3_1-1">
+        <img src="images/roya.webp" alt="Portræt af Roya Bamdad">
+        <div class="text">
+            <h2>Roya Bamdad</h2>
+            <p class="titel">Kreativ stifter og designer</p>
+        </div>
+    </section>
+
+    <!-- ========== 4: VIDEO ========== -->
+    <section class="video-sektion">
+        <h2>Kom tættere ind på stifterne bag CLARÓN</h2>
+
+        <div class="video-wrapper">
+            <video controls playsinline preload="metadata" poster="images/poster.jpg">
+                <source src="video/claus-interview-done.mp4" type="video/mp4">
+                Din browser understøtter ikke HTML-video.
+            </video>
+        </div>
+    </section>
+
+<!-- 5: Vision -->
+<section class="vision">
+    <div class="vision-kort">
+
+        <h2>Vores Vision</h2>
+
+        <p class="vision-intro">Konfirmationen er en af de første store dage, hvor man står i centrum.</p>
+
+        <p>Derfor skal kjolen ikke bare være smuk, men føles rigtig. Vores mål er, at hver pige går ud ad vores dør med ranke skuldre og et smil, klar til en dag, hun aldrig glemmer.</p>
+
+        <p>For det er netop det øjeblik, vi lever for: når hun træder frem i sin kjole, retter sig op og ser sig selv i spejlet. Når smilet breder sig, selvtilliden vokser, og hun stråler af glæde.</p>
+
+        <blockquote>Det er dét øjeblik, der holder os i live.</blockquote>
+ 
+    </div>
+
+</section>
+
+
+</main>
+
+<footer class="footer">
+
+</footer>
+
+<script>
+    // Burgermenu: åbner og lukker menuen på mobil
+    const burger = document.querySelector('.burger');
+    const nav = document.querySelector('.nav');
+
+    burger.addEventListener('click', () => {
+        nav.classList.toggle('open');
+        burger.classList.toggle('open');
+        burger.setAttribute('aria-expanded', nav.classList.contains('open'));
+    });
+</script>
+
+</body>
 </html>
