@@ -7,6 +7,7 @@
     <title>Konfirmationskjoler</title>
     <link rel="stylesheet" href="./style/generel.css">
     <link rel="stylesheet" href="./style/konfirmationskjoler.css">
+    <link rel="shortcut icon" href="./img_index/favicon.ico" type="image/x-icon">
 </head>
 
 <body>
@@ -49,9 +50,7 @@
             <h2>Konfirmationskjole Dicte</h2>
             <p>3.299,00 DKK</p>
 
-            <button class="se_kjolen">
-                <p>Se kjolen →</p>
-            </button>
+            <a href="produktside.html" class="se_kjolen">Se kjolen →</a>
         </div>
     </section>
 
@@ -81,32 +80,38 @@
     </section>
 
     <footer>
-        <div class="footer_kontakt">
-            <p>Kontakt</p>
-            <ul>
-                <li>COPENHAGENBRIDAL</li>
-                <li>by CLARÓN</li>
-                <li>Vester Farimagsgade 3</li>
-                <li>DK-1606, København V</li>
-                <li>Telefon: +45 33240300</li>
-                <li>E-mail: mail@claron.dk</li>
-                <li>CVR: 27426921</li>
-            </ul>
-        </div>
-
-        <div class="footer_midte">
-            <p class="footer_logo">CLARÓN</p>
-
-            <p>Tilmeld vores nyhedsbrev</p>
-
-            <form class="nyhedsbrev">
-                <input type="email" name="email" placeholder="Din E-mail" aria-label="Din e-mail" required>
-                <button type="submit">TILMELD</button>
-            </form>
-        </div>
-
-        <div class="footer_sociale_medier">
-            <p>Sociale Medier</p>
+        <div class="footer_container">
+            <div class="footer_kontakt">
+                <h3>Kontakt</h3>
+                <p>
+                    COPENHAGENBRIDAL<br>
+                    by CLARÓN<br>
+                    Vester Farimagsgade 3<br>
+                    DK-1606, København V<br>
+                    Telefon: +45 33240300<br>
+                    Email: mail@claron.dk<br>
+                    CVR: 27426921
+                </p>
+            </div>
+            <div class="footer_midte">
+                <a class="footer_logo" href="./index.html">CLARÓN</a>
+                <form class="nyhedsbrev_form">
+                    <label class="nyhedsbrev_email" for="nyhedsbrev_email">Tilmeld vores nyhedsbrev</label>
+                    <div class="nyhedsbrev_felter">
+                        <input class="email_input" type="email" id="nyhedsbrev_email" placeholder="Din E-mail" required>
+                        <button class="submit_knap" type="submit">TILMELD</button>
+                    </div>
+                </form>
+            </div>
+            <div class="footer_socials">
+                <h3>Sociale medier</h3>
+                <a href="https://www.facebook.com/claron.konfirmationskjoler/?locale=da_DK" aria-label="Facebook"><i
+                        class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/copenhagenbridal_konfirmation/" aria-label="Instagram"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@copenhagenbridal9237" aria-label="YouTube"><i
+                        class="fa-brands fa-youtube"></i></a>
+            </div>
         </div>
     </footer>
 </body>
