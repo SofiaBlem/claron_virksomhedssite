@@ -22,7 +22,7 @@ img {
 .grid_1-1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: var(--space-15);
+  gap: var(--space-2);
 
   .top_blok {
     display: grid;
@@ -44,10 +44,6 @@ img {
   }
 
   @media (width > 870px) {
-    .grid_1-1 {
-      gap: var(--space-2);
-    }
-
     .top_blok {
       grid-template-columns: 1fr 1fr;
       grid-column: 1/-1;
@@ -321,4 +317,357 @@ h3 {
 
 .accordion[open] .pil_ikon {
   transform: rotate(270deg);
+}
+
+/********** Header **********/
+.header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  background-color: var(--color-surface);
+}
+
+.logo {
+  color: var(--accent_color_dark);
+  font-size: var(--space-3);
+  letter-spacing: 1px;
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  text-decoration: none;
+}
+
+.menu {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.menu ul {
+  display: flex;
+  gap: var(--space-2);
+  list-style: none;
+}
+
+.menu a {
+  color: var(--text_dark);
+  font-size: var(--space-1);
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.02rem;
+  line-height: var(--space-15);
+  text-decoration: none;
+}
+
+.menu a:hover {
+  font-weight: bold;
+}
+
+.ikon img {
+  width: var(--space-2);
+  height: var(--space-2);
+}
+
+/* Kryds og pile skjules på computer */
+.luk,
+.menu-pil {
+  display: none;
+}
+
+.luk {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Burger skjules på computer */
+.burger {
+  display: none;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Header og hero – mobil */
+@media (max-width: 900px) {
+  .header {
+    gap: var(--space-1);
+    padding: var(--space-2) var(--space-4);
+  }
+
+  /* Burger vises */
+  .burger {
+    display: block;
+  }
+
+  .burger img,
+  .ikon img {
+    width: var(--space-2);
+    height: var(--space-2);
+  }
+
+  /* Logo i midten */
+  .logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: var(--space-3);
+  }
+
+  /* Gave helt til højre */
+  .ikon-gave {
+    margin-left: auto;
+  }
+
+  /* Menuen fylder hele skærmen */
+  .menu.aaben {
+    display: block;
+  }
+
+  .luk {
+    display: block;
+  }
+
+  .luk img {
+    width: var(--space-2);
+    height: var(--space-2);
+  }
+
+  .menu ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    margin-top: 80px;
+  }
+
+  .menu a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text_light);
+    font-size: 17px;
+    font-weight: bold;
+  }
+
+  .menu-pil {
+    display: block;
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+}
+
+/* Burgermenu – venstre halvdel på mobil */
+@media (max-width: 900px) {
+  .header .menu {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100vh;
+    margin: 0;
+    padding: var(--space-3) var(--space-2);
+    background-color: var(--accent_color_dark);
+    z-index: 100;
+    box-shadow: 5px 0 20px rgba(0, 0, 0, 0.3);
+
+    /* Skjult ude til venstre */
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition:
+      transform 0.4s ease,
+      visibility 0.4s;
+  }
+
+  .header .menu.aaben {
+    /* Glider ind */
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .header .menu ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    margin-top: 80px;
+  }
+
+  .header .menu a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 400;
+  }
+
+  .header .menu a:hover,
+  .header .menu a.aktiv {
+    font-weight: bold;
+  }
+
+  .header .luk {
+    display: block;
+  }
+
+  .header .luk img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .header .menu-pil {
+    display: block;
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+}
+
+/********** Footer **********/
+.footer_container {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+  gap: var(--space-2);
+}
+
+.footer_midte {
+  display: grid;
+  text-align: center;
+  gap: var(--space-2);
+}
+
+.nyhedsbrev_form {
+  display: grid;
+  gap: var(--space-05);
+}
+
+@media (width < 870px) {
+  .footer_midte {
+    display: contents;
+  }
+
+  .footer_logo {
+    grid-row: 1;
+  }
+
+  .footer_kontakt {
+    grid-row: 2;
+  }
+
+  .footer_socials {
+    grid-row: 3;
+  }
+}
+
+@media (width > 870px) {
+  .footer_container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+}
+
+/** Footer styling **/
+footer {
+  background-color: var(--accent_color_dark);
+  color: var(--text_light);
+  padding: var(--space-2) var(--space-4);
+}
+
+.footer_container p {
+  color: var(--text_light);
+}
+
+.footer_container h3 {
+  color: var(--text_light);
+}
+
+.footer_logo {
+  color: var(--text_light);
+  font-size: var(--space-3);
+  line-height: 1;
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  text-decoration: none;
+  border-bottom: 1px solid var(--text_light);
+  padding: 0 var(--space-2) var(--space-05);
+}
+
+.footer_socials a {
+  display: inline-flex;
+  align-items: center;
+  margin-right: var(--space-05);
+  color: inherit;
+  text-decoration: none;
+  color: #f3eddf;
+  font-size: var(--space-15);
+  text-decoration: none;
+  transition: color 0.3s;
+  &:hover {
+    color: var(--accent_color_light);
+  }
+}
+
+.nyhedsbrev_email {
+  font-size: var(--space-1);
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.02rem;
+  line-height: var(--space-15);
+}
+
+.email_input {
+  background-color: var(--accent_color_dark);
+  color: var(--text_light);
+  padding: var(--space-05) var(--space-1);
+  border: 1px solid var(--text_light);
+  font-size: var(--space-1);
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.02rem;
+  line-height: var(--space-15);
+  cursor: pointer;
+}
+
+.submit_knap {
+  background-color: var(--color-page);
+  color: var(--accent_color_dark);
+  padding: var(--space-05) var(--space-1);
+  border: 1px solid var(--text_light);
+  font-size: var(--space-1);
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.02rem;
+  line-height: var(--space-15);
+  cursor: pointer;
+  transition: color 0.3s;
+  &:hover {
+    background-color: var(--accent_color_light);
+    border: 1px solid var(--accent_color_light);
+  }
+}
+
+.nyhedsbrev_felter input::placeholder {
+  font-size: var(--space-1);
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.02rem;
+  line-height: var(--space-15);
+  color: var(--text_light);
+  opacity: 50%;
 }
