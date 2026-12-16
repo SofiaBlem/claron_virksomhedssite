@@ -188,8 +188,8 @@ ul {
 
   .burger img,
   .ikon img {
-    width: 30px;
-    height: 30px;
+    width: var(--space-2);
+    height: var(--space-2);
   }
 
   /* Logo i midten */
@@ -197,7 +197,7 @@ ul {
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
-    font-size: 34px;
+    font-size: var(--space-3);
   }
 
   /* Gave helt til højre */

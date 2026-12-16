@@ -11,12 +11,53 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
+    <link rel="icon" href="favicon (1).ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="./style/generel.css">
     <link rel="stylesheet" href="./style/produktside.css">
 </head>
 
 <body>
-    <header></header>
+    <header class="header">
+        <button class="burger" aria-label="Åbn menu" aria-expanded="false">
+            <img src="./img_index/burger.png" alt="">
+        </button>
+        <a href="index.html" class="logo">CLARÓN</a>
+        <nav class="menu">
+            <button class="luk" aria-label="Luk menu">
+                <img src="./img_index/luk.png" alt="">
+            </button>
+
+            <ul>
+                <li>
+                    <a href="index.html" class="aktiv">
+                        Forside <img src="./img_index/menu-pil.png" alt="" class="menu-pil">
+                    </a>
+                </li>
+                <li>
+                    <a href="konfirmationskjoler.html">
+                        Konfirmationskjoler <img src="./img_index/menu-pil.png" alt="" class="menu-pil">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        Kollektioner <img src="./img_index/menu-pil.png" alt="" class="menu-pil">
+                    </a>
+                </li>
+                <li>
+                    <a href="om_os.html">
+                        Om os <img src="./img_index/menu-pil.png" alt="" class="menu-pil">
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <a href="#" class="ikon ikon-sog">
+            <img src="./img_index/sog.png" alt="Søg">
+        </a>
+        <a href="#" class="ikon ikon-gave">
+            <img src="./img_index/gave.png" alt="Kurv">
+        </a>
+    </header>
 
     <main>
         <section class="produkt_sektion">
@@ -185,7 +226,42 @@
         </section>
     </main>
 
-    <footer></footer>
+    <footer>
+        <div class="footer_container">
+            <div class="footer_kontakt">
+                <h3>Kontakt</h3>
+                <p>
+                    COPENHAGENBRIDAL<br>
+                    by CLARÓN<br>
+                    Vester Farimagsgade 3<br>
+                    DK-1606, København V<br>
+                    Telefon: +45 33240300<br>
+                    Email: mail@claron.dk<br>
+                    CVR: 27426921
+                </p>
+            </div>
+            <div class="footer_midte">
+                <a class="footer_logo" href="./index.html">CLARÓN</a>
+                <form class="nyhedsbrev_form">
+                    <label class="nyhedsbrev_email" for="nyhedsbrev_email">Tilmeld vores nyhedsbrev</label>
+                    <div class="nyhedsbrev_felter">
+                        <input class="email_input" type="email" id="nyhedsbrev_email" placeholder="Din E-mail" required>
+                        <button class="submit_knap" type="submit">TILMELD</button>
+                    </div>
+                </form>
+            </div>
+            <div class="footer_socials">
+                <h3>Sociale medier</h3>
+                <a href="https://www.facebook.com/claron.konfirmationskjoler/?locale=da_DK" aria-label="Facebook"><i
+                        class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/copenhagenbridal_konfirmation/" aria-label="Instagram"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@copenhagenbridal9237" aria-label="YouTube"><i
+                        class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script src="script_index.js"></script>
 </body>
 
 </html>
