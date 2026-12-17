@@ -494,6 +494,7 @@ footer {
   font-weight: 600;
   font-style: normal;
   text-decoration: none;
+  border-bottom: 1px solid var(--text_light);
   padding: 0 var(--space-2) var(--space-05);
 }
 
@@ -510,6 +511,154 @@ footer {
 .sociale-ikoner img {
   width: 20px;
   height: 20px;
+}
+
+.nyhedsbrev_email {
+  font-size: var(--space-1);
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.02rem;
+  line-height: var(--space-15);
+}
+
+.email_input {
+  background-color: var(--accent_color_dark);
+  color: var(--text_light);
+  padding: var(--space-05) var(--space-1);
+  border: 1px solid var(--text_light);
+  font-size: var(--space-1);
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.02rem;
+  line-height: var(--space-15);
+  cursor: pointer;
+}
+
+.submit_knap {
+  background-color: var(--color-page);
+  color: var(--accent_color_dark);
+  padding: var(--space-05) var(--space-1);
+  border: 1px solid var(--text_light);
+  font-size: var(--space-1);
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.02rem;
+  line-height: var(--space-15);
+  cursor: pointer;
+  transition: color 0.3s;
+  &:hover {
+    background-color: var(--accent_color_light);
+    border: 1px solid var(--accent_color_light);
+  }
+}
+
+.nyhedsbrev_felter input::placeholder {
+  font-size: var(--space-1);
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.02rem;
+  line-height: var(--space-15);
+  color: var(--text_light);
+  opacity: 50%;
+}
+
+/********** Footer **********/
+.footer_container {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+  gap: var(--space-2);
+}
+
+.footer_midte {
+  display: grid;
+  text-align: center;
+  gap: var(--space-2);
+}
+
+.nyhedsbrev_form {
+  display: grid;
+  gap: var(--space-05);
+}
+
+@media (width < 870px) {
+  .footer_midte {
+    display: contents;
+  }
+
+  .footer_logo {
+    grid-row: 1;
+  }
+
+  .footer_kontakt {
+    grid-row: 2;
+  }
+
+  .footer_socials {
+    grid-row: 3;
+  }
+}
+
+@media (width > 870px) {
+  .footer_container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+/** Footer styling **/
+footer {
+  background-color: var(--accent_color_dark);
+  color: var(--text_light);
+  padding: var(--space-2) var(--space-4);
+}
+
+.footer_container p {
+  color: var(--text_light);
+}
+
+.footer_container h3 {
+  color: var(--text_light);
+}
+
+.footer_logo {
+  color: var(--text_light);
+  font-size: var(--space-3);
+  line-height: 1;
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  text-decoration: none;
+  border-bottom: 1px solid var(--text_light);
+  padding: 0 var(--space-2) var(--space-05);
+}
+
+h3 {
+  margin-bottom: var(--space-05);
+}
+
+.footer_socials a {
+  display: inline-flex;
+  align-items: center;
+  margin-right: var(--space-05);
+  color: inherit;
+  text-decoration: none;
+  color: #f3eddf;
+  font-size: var(--space-15);
+  text-decoration: none;
+  transition: color 0.3s;
+  &:hover {
+    color: var(--accent_color_light);
+  }
 }
 
 .nyhedsbrev_email {
