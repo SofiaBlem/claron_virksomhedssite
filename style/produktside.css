@@ -601,6 +601,7 @@ footer {
   font-weight: 600;
   font-style: normal;
   text-decoration: none;
+  border-bottom: 1px solid var(--text_light);
   padding: 0 var(--space-2) var(--space-05);
 }
 
